@@ -1,0 +1,228 @@
+.messageContent {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  overflow-x: auto;
+  overflow-y: visible;
+}
+
+.markdown {
+  line-height: 1.6;
+  color: inherit;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.markdown p {
+  margin: 0.5em 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+}
+
+.markdown pre {
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: pre;
+  word-wrap: normal;
+  background: #1e1e1e;
+  color: #d4d4d4;
+  padding: 16px;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+
+.markdown code {
+  max-width: 100%;
+  white-space: pre;
+  word-wrap: normal;
+  font-family: 'Fira Code', 'Cascadia Code', 'Courier New', monospace;
+  font-size: 14px;
+}
+
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown h4 {
+  margin: 1em 0 0.5em 0;
+  font-weight: 600;
+}
+
+.markdown h1 { font-size: 1.5em; }
+.markdown h2 { font-size: 1.3em; }
+.markdown h3 { font-size: 1.1em; }
+.markdown h4 { font-size: 1em; }
+
+.markdown strong {
+  font-weight: 600;
+}
+
+.markdown em {
+  font-style: italic;
+}
+
+.markdown code {
+  background: rgba(0, 0, 0, 0.1);
+  padding: 0.2em 0.4em;
+  border-radius: 3px;
+  font-family: 'Fira Code', 'Cascadia Code', 'Courier New', monospace;
+  font-size: 0.9em;
+}
+
+.markdown ul,
+.markdown ol {
+  margin: 0.5em 0;
+  padding-left: 1.5em;
+}
+
+.markdown li {
+  margin: 0.25em 0;
+}
+
+.markdown blockquote {
+  border-left: 3px solid #ccc;
+  padding-left: 1em;
+  margin: 0.5em 0;
+  color: #666;
+}
+
+.markdown a {
+  color: #6366f1;
+  text-decoration: none;
+}
+
+.markdown a:hover {
+  text-decoration: underline;
+}
+
+.markdown hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 1em 0;
+}
+
+.markdown table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.5em 0;
+}
+
+.markdown th,
+.markdown td {
+  border: 1px solid #ddd;
+  padding: 0.5em;
+  text-align: left;
+}
+
+.markdown th {
+  background: rgba(0, 0, 0, 0.05);
+  font-weight: 600;
+}
+
+.codeBlock {
+  margin: 12px 0;
+  border-radius: 8px;
+  overflow: visible;
+  background: #1e1e1e;
+  border: 1px solid #333;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.codeHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #2d2d2d;
+  border-bottom: 1px solid #333;
+}
+
+.language {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #888;
+  letter-spacing: 0.5px;
+}
+
+.copyBtn {
+  padding: 4px 12px;
+  border: none;
+  border-radius: 4px;
+  background: #3a3a3a;
+  color: #ddd;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.copyBtn:hover {
+  background: #4a4a4a;
+}
+
+.copyBtn:active {
+  transform: scale(0.95);
+}
+
+.code {
+  margin: 0;
+  padding: 16px;
+  overflow-x: auto;
+  font-family: 'Fira Code', 'Cascadia Code', 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #d4d4d4;
+  background: #1e1e1e;
+  max-width: 100%;
+  white-space: pre;
+}
+
+.code code {
+  font-family: inherit;
+}
+
+/* Scrollbar personalizada para blocos de código */
+.code::-webkit-scrollbar {
+  height: 8px;
+}
+
+.code::-webkit-scrollbar-track {
+  background: #2d2d2d;
+}
+
+.code::-webkit-scrollbar-thumb {
+  background: #4a4a4a;
+  border-radius: 4px;
+}
+
+.code::-webkit-scrollbar-thumb:hover {
+  background: #5a5a5a;
+}
+
+/* Syntax highlighting para JSON - estilo VS Code Dark+ */
+.code :global(.json-key) {
+  color: #9cdcfe;
+}
+
+.code :global(.json-string) {
+  color: #ce9178;
+}
+
+.code :global(.json-number) {
+  color: #b5cea8;
+}
+
+.code :global(.json-boolean) {
+  color: #569cd6;
+}
+
+.code :global(.json-null) {
+  color: #569cd6;
+}

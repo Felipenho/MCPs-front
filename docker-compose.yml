@@ -1,0 +1,18 @@
+services:
+  frontend:
+    container_name: frontend
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      - MCP_CLIENT_BACKEND=http://backend:8080/api
+      - OAUTH_SERVER=http://oauth-server:8000
+    networks:
+      - caerel
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+networks:
+  caerel:
+    external: true
